@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Calculations - Questions 4(b) and 4(c)</title>
+<style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; padding: 24px; }
+    .demo { margin: 18px 0 36px; }
+    .container {
+        display: flex;
+        background: #e5e7eb;
+        border: 2px solid #333;
+        height: 90px;
+    }
+    .grow-container { width: 1200px; }
+    .shrink-container { width: 600px; }
+    .item {
+        min-width: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-weight: bold;
+        border: 1px solid white;
+    }
+    .grow-one { flex: 1 1 200px; background: steelblue; }
+    .grow-two { flex: 2 1 200px; background: seagreen; }
+    .shrink-one { flex: 0 1 400px; background: steelblue; }
+    .shrink-two { flex: 0 2 400px; background: seagreen; }
+    p { line-height: 1.5; }
+</style>
+</head>
+<body>
+    <h1>Flexbox Calculations</h1>
+
+    <section class="demo">
+        <h2>Question 4(b): Flex-Grow</h2>
+        <p>Container width: 1200px. Flex values: 1 1 200px, 2 1 200px, 1 1 200px.</p>
+        <div class="container grow-container">
+            <div class="item grow-one">Item 1</div>
+            <div class="item grow-two">Item 2</div>
+            <div class="item grow-one">Item 3</div>
+        </div>
+    </section>
+
+    <section class="demo">
+        <h2>Question 4(c): Flex-Shrink</h2>
+        <p>Container width: 600px. Flex values: 0 1 400px and 0 2 400px.</p>
+        <div class="container shrink-container">
+            <div class="item shrink-one">Item 1</div>
+            <div class="item shrink-two">Item 2</div>
+        </div>
+    </section>
+</body>
+</html>
